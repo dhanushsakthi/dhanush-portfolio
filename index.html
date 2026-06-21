@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhanush S | Portfolio - AI & Data Science Student | Software Developer</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional portfolio of Dhanush S, an AI & Data Science student and aspiring Software Developer. Explore projects in Machine Learning, Web Development, and Data Analytics.">
+    <meta name="keywords" content="Dhanush S, Dhanush portfolio, AI student, Data Science, Software Developer, Machine Learning, Web Development, Java, Python, React, Novitech, LiveWire, Auro Tech">
+    <meta name="author" content="Dhanush S">
+    
+    <!-- Open Graph / Social Media Meta -->
+    <meta property="og:title" content="Dhanush S | Portfolio">
+    <meta property="og:description" content="Turning Ideas Into Intelligent Digital Solutions. Aspiring Software Developer & AI Enthusiast.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dhanushsakthi.github.io">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="logo-link">
+                <span class="logo-dot"></span>Dhanush<span class="logo-accent">.S</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#experience" class="nav-item">Experience</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#certifications" class="nav-item">Certificates</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Switcher Toggle -->
+                <div class="theme-switch-wrapper" title="Toggle Theme">
+                    <label class="theme-switch" for="theme-checkbox">
+                        <input type="checkbox" id="theme-checkbox" />
+                        <div class="slider-round">
+                            <i class="fa-solid fa-moon moon-icon"></i>
+                            <i class="fa-solid fa-sun sun-icon"></i>
+                        </div>
+                    </label>
+                </div>
+                
+                <a href="resume.pdf" download="Dhanush_S_Resume.pdf" class="btn btn-secondary resume-btn" id="nav-resume-btn">
+                    <i class="fa-solid fa-download"></i> Resume
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Single Page Scrolling Container -->
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="home" class="section hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-wrapper animate-fade-up">
+                        <span class="hero-badge">
+                            <i class="fa-solid fa-graduation-cap"></i> AI & DS Student | Aspiring Developer
+                        </span>
+                    </div>
+                    
+                    <h1 class="hero-title animate-fade-up" style="animation-delay: 0.1s;">
+                        Turning Ideas Into <br>
+                        <span class="gradient-text">Intelligent Solutions</span>
+                    </h1>
+                    
+                    <h2 class="hero-name animate-fade-up" style="animation-delay: 0.2s;">
+                        Hi, I'm <span class="highlight-name">Dhanush S</span>
+                    </h2>
+                    
+                    <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.3s;">
+                        Building intelligent solutions through <span id="typing-text">Web Development</span>
+                    </p>
+                    
+                    <p class="hero-desc animate-fade-up" style="animation-delay: 0.4s;">
+                        Aspiring Software Developer and AI Enthusiast passionate about building real-world applications using Java, Python, Machine Learning, Data Analytics, and Modern Web Technologies.
+                    </p>
+                    
+                    <div class="hero-actions animate-fade-up" style="animation-delay: 0.5s;">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-code"></i> View Projects
+                        </a>
+                        <a href="resume.pdf" download="Dhanush_S_Resume.pdf" class="btn btn-secondary">
+                            <i class="fa-solid fa-file-pdf"></i> Download Resume
+                        </a>
+                        <a href="#contact" class="btn btn-tertiary">
+                            <i class="fa-solid fa-paper-plane"></i> Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side Interactive Graphic -->
+                <div class="hero-graphic animate-fade-up" style="animation-delay: 0.3s;">
+                    <div class="developer-card-wrapper">
+                        <!-- Profile Card Glassmorphism -->
+                        <div class="dev-card">
+                            <div class="dev-card-header">
+                                <div class="dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="title">dhanush_s.py</div>
+                            </div>
+                            <div class="dev-card-body">
+                                <pre><code><span class="code-keyword">class</span> <span class="code-class">Developer</span>:
+    <span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):
+        self.name = <span class="code-str">"Dhanush S"</span>
+        self.role = <span class="code-str">"AI & Data Science Student"</span>
+        self.passions = [<span class="code-str">"AI"</span>, <span class="code-str">"Web Dev"</span>, <span class="code-str">"DS"</span>]
+        
+    <span class="code-keyword">def</span> <span class="code-func">build_solutions</span>(self):
+        <span class="code-keyword">return</span> [<span class="code-str">"Innovation"</span>, <span class="code-str">"Impact"</span>]</code></pre>
+                            </div>
+                        </div>
+
+                        <!-- Floating Tech Icons -->
+                        <div class="floating-icon icon-python" title="Python"><i class="fa-brands fa-python"></i></div>
+                        <div class="floating-icon icon-java" title="Java"><i class="fa-brands fa-java"></i></div>
+                        <div class="floating-icon icon-ai" title="AI & Machine Learning"><i class="fa-solid fa-brain"></i></div>
+                        <div class="floating-icon icon-react" title="React"><i class="fa-brands fa-react"></i></div>
+                        <div class="floating-icon icon-github" title="GitHub"><i class="fa-brands fa-github"></i></div>
+                        <div class="floating-icon icon-js" title="JavaScript"><i class="fa-brands fa-js"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Bar Section -->
+            <div class="container stats-container animate-fade-up" style="animation-delay: 0.6s;">
+                <div class="stats-grid">
+                    <div class="stat-item glass-card">
+                        <div class="stat-number">8+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item glass-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Internships</div>
+                    </div>
+                    <div class="stat-item glass-card">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                    <div class="stat-item glass-card">
+                        <div class="stat-number">AI & DS</div>
+                        <div class="stat-label">B.Tech Student</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT ME SECTION -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header animate-scroll">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Turning Ideas Into Intelligent Solutions</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info animate-scroll">
+                        <p class="lead-text">
+                            I am Dhanush S, a B.Tech Artificial Intelligence and Data Science student with a strong passion for software development, machine learning, and innovative problem-solving.
+                        </p>
+                        <p class="body-text">
+                            I enjoy transforming ideas into practical digital solutions through AI, web development, and data-driven technologies. Through internships, freelance projects, and continuous learning, I have gained hands-on experience in building real-world applications that focus on usability, performance, and innovation.
+                        </p>
+                        <p class="body-text">
+                            My goal is to contribute to impactful software products while continuously growing as a developer and technology professional. I am actively seeking Software Developer and AI engineering roles where I can deploy my technical skill set to solve challenging industry problems.
+                        </p>
+                        <div class="about-meta">
+                            <div class="meta-item">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <div>
+                                    <strong>Education</strong>
+                                    <span>B.Tech AI & DS, AVS Engineering College</span>
+                                </div>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <strong>Location</strong>
+                                    <span>Nagapattinam, Tamil Nadu</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-visual animate-scroll">
+                        <div class="glass-card visual-card">
+                            <div class="terminal-header">
+                                <span class="term-dot"></span>
+                                <span class="term-dot"></span>
+                                <span class="term-dot"></span>
+                                <span class="term-title">system_info.sh</span>
+                            </div>
+                            <div class="terminal-body">
+                                <div class="term-line"><span class="term-prompt">$</span> neofetch</div>
+                                <div class="term-line"><span class="term-key">OS:</span> Dhanush Portfolio OS v2.0</div>
+                                <div class="term-line"><span class="term-key">Host:</span> AVS Engineering College (2023-Present)</div>
+                                <div class="term-line"><span class="term-key">CGPA:</span> 8.05 / 10</div>
+                                <div class="term-line"><span class="term-key">Interests:</span> AI, Machine Learning, Web Technologies</div>
+                                <div class="term-line"><span class="term-key">Primary Shell:</span> Python / Java / JavaScript</div>
+                                <div class="term-line"><span class="term-key">Status:</span> Seeking 2026 Developer Placements</div>
+                                <div class="term-line"><span class="term-prompt">$</span> <span class="cursor-blink">|</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SKILLS SECTION -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header animate-scroll">
+                    <span class="section-tag">Expertise</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Skill Cards Grid -->
+                <div class="skills-grid">
+                    <!-- Programming Card -->
+                    <div class="skill-category-card glass-card animate-scroll">
+                        <div class="skill-card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Programming Languages</h3>
+                        <ul class="skill-list">
+                            <li><span class="bullet"></span>Java</li>
+                            <li><span class="bullet"></span>Python</li>
+                            <li><span class="bullet"></span>C / C++</li>
+                            <li><span class="bullet"></span>JavaScript</li>
+                        </ul>
+                    </div>
+
+                    <!-- Web Dev Card -->
+                    <div class="skill-category-card glass-card animate-scroll" style="animation-delay: 0.1s;">
+                        <div class="skill-card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Web Development</h3>
+                        <ul class="skill-list">
+                            <li><span class="bullet"></span>HTML5 & CSS3</li>
+                            <li><span class="bullet"></span>React</li>
+                            <li><span class="bullet"></span>Streamlit Apps</li>
+                            <li><span class="bullet"></span>Responsive Design</li>
+                        </ul>
+                    </div>
+
+                    <!-- AI & DS Card -->
+                    <div class="skill-category-card glass-card animate-scroll" style="animation-delay: 0.2s;">
+                        <div class="skill-card-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>AI & Data Science</h3>
+                        <ul class="skill-list">
+                            <li><span class="bullet"></span>Machine Learning</li>
+                            <li><span class="bullet"></span>Data Analytics</li>
+                            <li><span class="bullet"></span>Prompt Engineering</li>
+                            <li><span class="bullet"></span>Scikit-Learn, NumPy, Pandas</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools Card -->
+                    <div class="skill-category-card glass-card animate-scroll" style="animation-delay: 0.3s;">
+                        <div class="skill-card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <h3>Tools & Platforms</h3>
+                        <ul class="skill-list">
+                            <li><span class="bullet"></span>Git & GitHub</li>
+                            <li><span class="bullet"></span>Postman</li>
+                            <li><span class="bullet"></span>Power BI</li>
+                            <li><span class="bullet"></span>n8n & Zapier</li>
+                            <li><span class="bullet"></span>Claude AI</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Skill Bar Showcase -->
+                <div class="skill-bars-showcase glass-card animate-scroll">
+                    <h3>Proficiency Benchmarks</h3>
+                    <div class="skill-bars-grid">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-bar-name">Python</span>
+                                <span class="skill-bar-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-bar-name">Java</span>
+                                <span class="skill-bar-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-bar-name">Machine Learning</span>
+                                <span class="skill-bar-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-bar-name">Web Development</span>
+                                <span class="skill-bar-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-header">
+                                <span class="skill-bar-name">GitHub / Version Control</span>
+                                <span class="skill-bar-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. EXPERIENCE SECTION -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="section-header animate-scroll">
+                    <span class="section-tag">Career History</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Timeline Container -->
+                <div class="timeline-container">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item animate-scroll">
+                        <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2026 - Present</span>
+                            <h3>Web Developer (Full-Time)</h3>
+                            <h4 class="company-name">Auro Tech Solutions</h4>
+                            <p class="timeline-desc">
+                                Developing and deploying responsive client-centric web platforms using HTML, CSS, JavaScript, and React. Architecting end-to-end product lifecycles, hosting setups via Hostinger, and optimizing UI/UX components.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Hostinger</span>
+                                <span class="tag">UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item animate-scroll">
+                        <div class="timeline-dot"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2025 - Present</span>
+                            <h3>Freelance Web Developer</h3>
+                            <h4 class="company-name">Self-Employed</h4>
+                            <p class="timeline-desc">
+                                Building and deploying robust business portals. Managing client requirements directly, handling server-side setups, and delivering responsive landing pages and web applications with cross-device compatibility.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Web Hosting</span>
+                                <span class="tag">Client Management</span>
+                                <span class="tag">Vanilla JS</span>
+                                <span class="tag">CSS Grid</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item animate-scroll">
+                        <div class="timeline-dot"><i class="fa-solid fa-chart-line"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2024</span>
+                            <h3>Data Analytics Intern</h3>
+                            <h4 class="company-name">Novitech Solutions</h4>
+                            <p class="timeline-desc">
+                                Executed rigorous dataset cleaning and preprocessing pipelines. Configured multi-dimensional business dashboards in Power BI and synthesized actionable insight reports mapping operational trends.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Power BI</span>
+                                <span class="tag">Data Wrangling</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">Excel</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item animate-scroll">
+                        <div class="timeline-dot"><i class="fa-solid fa-brain"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2024</span>
+                            <h3>Machine Learning Intern</h3>
+                            <h4 class="company-name">LiveWire</h4>
+                            <p class="timeline-desc">
+                                Designed and tuned classification and regression models in Python using Scikit-Learn. Performed comprehensive feature engineering, scaling, and evaluation metrics mapping across real-world datasets.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Scikit-Learn</span>
+                                <span class="tag">Pandas</span>
+                                <span class="tag">ML Models</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 -->
+                    <div class="timeline-item animate-scroll">
+                        <div class="timeline-dot"><i class="fa-solid fa-network-wired"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2023</span>
+                            <h3>Frontend Developer Intern</h3>
+                            <h4 class="company-name">Auro Tech Solutions</h4>
+                            <p class="timeline-desc">
+                                Formulated responsive UI interfaces using HTML, CSS, JavaScript, and React. Audited cross-browser compatibility matrixes and collaborated closely with core developer cohorts.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">HTML/CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">React</span>
+                                <span class="tag">UI Layouts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROJECTS SECTION -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header animate-scroll">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1: AI Crowd Interaction Wall -->
+                    <div class="project-card glass-card animate-scroll" data-project-id="1">
+                        <div class="project-image-placeholder pr-gradient-1">
+                            <i class="fa-solid fa-users-viewfinder"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="proj-tag">Python</span>
+                                <span class="proj-tag">OpenCV</span>
+                                <span class="proj-tag">MediaPipe</span>
+                            </div>
+                            <h3>AI Crowd Interaction Wall</h3>
+                            <p>Interactive computer vision installation tracking face structures and crowd coordinates in real-time.</p>
+                            <div class="project-footer-btns">
+                                <button class="btn-project-detail btn-text" data-project-id="1">
+                                    Project Details <i class="fa-solid fa-arrow-right-long"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Credit Risk System -->
+                    <div class="project-card glass-card animate-scroll" data-project-id="2" style="animation-delay: 0.1s;">
+                        <div class="project-image-placeholder pr-gradient-2">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="proj-tag">Python</span>
+                                <span class="proj-tag">Scikit-Learn</span>
+                                <span class="proj-tag">Pandas</span>
+                            </div>
+                            <h3>Credit Risk System</h3>
+                            <p>Predictive machine learning pipeline analyzing and classifying credit default risk profiles.</p>
+                            <div class="project-footer-btns">
+                                <button class="btn-project-detail btn-text" data-project-id="2">
+                                    Project Details <i class="fa-solid fa-arrow-right-long"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Football Maze Solver -->
+                    <div class="project-card glass-card animate-scroll" data-project-id="3" style="animation-delay: 0.2s;">
+                        <div class="project-image-placeholder pr-gradient-3">
+                            <i class="fa-solid fa-futbol"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="proj-tag">Pygame</span>
+                                <span class="proj-tag">RL</span>
+                                <span class="proj-tag">A*</span>
+                            </div>
+                            <h3>Football Maze Solver</h3>
+                            <p>Reinforcement Learning engine executing Q-learning paths with fallback A* search formulas.</p>
+                            <div class="project-footer-btns">
+                                <button class="btn-project-detail btn-text" data-project-id="3">
+                                    Project Details <i class="fa-solid fa-arrow-right-long"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Space Maze Game -->
+                    <div class="project-card glass-card animate-scroll" data-project-id="4">
+                        <div class="project-image-placeholder pr-gradient-6">
+                            <i class="fa-solid fa-rocket"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="proj-tag">Python</span>
+                                <span class="proj-tag">Turtle Graphics</span>
+                            </div>
+                            <h3>Space Maze Game</h3>
+                            <p>Event-driven flight simulation mapping flight routes and particle collision bounds.</p>
+                            <div class="project-footer-btns">
+                                <button class="btn-project-detail btn-text" data-project-id="4">
+                                    Project Details <i class="fa-solid fa-arrow-right-long"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Car Racing Game -->
+                    <div class="project-card glass-card animate-scroll" data-project-id="5" style="animation-delay: 0.1s;">
+                        <div class="project-image-placeholder pr-gradient-4">
+                            <i class="fa-solid fa-car-side"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="proj-tag">Python</span>
+                                <span class="proj-tag">Turtle Graphics</span>
+                            </div>
+                            <h3>Car Racing Game</h3>
+                            <p>Multi-player racing screen tracking keyboard controls, steering vectors, and track collisions.</p>
+                            <div class="project-footer-btns">
+                                <button class="btn-project-detail btn-text" data-project-id="5">
+                                    Project Details <i class="fa-solid fa-arrow-right-long"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Coin Hunter Game -->
+                    <div class="project-card glass-card animate-scroll" data-project-id="6" style="animation-delay: 0.2s;">
+                        <div class="project-image-placeholder pr-gradient-5">
+                            <i class="fa-solid fa-coins"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="proj-tag">Python</span>
+                                <span class="proj-tag">Turtle Graphics</span>
+                            </div>
+                            <h3>Coin Hunter Game</h3>
+                            <p>Dynamic arcade game spawning items randomly and calculating overlap distance bounds.</p>
+                            <div class="project-footer-btns">
+                                <button class="btn-project-detail btn-text" data-project-id="6">
+                                    Project Details <i class="fa-solid fa-arrow-right-long"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 7: 2D Maze Game -->
+                    <div class="project-card glass-card animate-scroll" data-project-id="7">
+                        <div class="project-image-placeholder pr-gradient-1">
+                            <i class="fa-solid fa-gamepad"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="proj-tag">Pygame</span>
+                                <span class="proj-tag">Python</span>
+                            </div>
+                            <h3>2D Maze Game</h3>
+                            <p>Grid maze generator rendering dynamic path meshes utilizing depth-first backtracking search.</p>
+                            <div class="project-footer-btns">
+                                <button class="btn-project-detail btn-text" data-project-id="7">
+                                    Project Details <i class="fa-solid fa-arrow-right-long"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 8: Movie Recommendation System -->
+                    <div class="project-card glass-card animate-scroll" data-project-id="8" style="animation-delay: 0.1s;">
+                        <div class="project-image-placeholder pr-gradient-3">
+                            <i class="fa-solid fa-film"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="proj-tag">Python</span>
+                                <span class="proj-tag">Pandas</span>
+                                <span class="proj-tag">Content-Filtering</span>
+                            </div>
+                            <h3>Movie Recommendation System</h3>
+                            <p>Algorithmic search engine executing cosine similarity matches over movies TF-IDF metadata profiles.</p>
+                            <div class="project-footer-btns">
+                                <button class="btn-project-detail btn-text" data-project-id="8">
+                                    Project Details <i class="fa-solid fa-arrow-right-long"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. CERTIFICATIONS & ACHIEVEMENTS SECTION -->
+        <section id="certifications" class="section cert-section">
+            <div class="container">
+                <div class="section-header animate-scroll">
+                    <span class="section-tag">Credentials</span>
+                    <h2 class="section-title">Certifications & Achievements</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="cert-grid-layout">
+                    <!-- Achievements Column -->
+                    <div class="achievements-column glass-card animate-scroll">
+                        <h3>Key Achievements</h3>
+                        <ul class="achievement-list">
+                            <li>
+                                <div class="ach-icon"><i class="fa-solid fa-briefcase"></i></div>
+                                <div class="ach-text">
+                                    <strong>Multi-disciplinary Internships</strong>
+                                    <span>Completed internships across Machine Learning, Data Analytics, and Web Development, demonstrating versatile technical execution.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="ach-icon"><i class="fa-solid fa-folder-open"></i></div>
+                                <div class="ach-text">
+                                    <strong>8+ Real-world Projects</strong>
+                                    <span>Designed and integrated functional systems in AI models, desktop simulators, and interactive widgets.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="ach-icon"><i class="fa-solid fa-globe"></i></div>
+                                <div class="ach-text">
+                                    <strong>Freelance Infrastructure</strong>
+                                    <span>Consulted and developed business websites, managing client codebases, layouts, and server hosting.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Certifications Column -->
+                    <div class="certs-column animate-scroll">
+                        <div class="certs-grid">
+                            <div class="cert-card glass-card">
+                                <i class="fa-solid fa-certificate cert-icon"></i>
+                                <div class="cert-details">
+                                    <h4>Google Cloud Agentic AI</h4>
+                                    <span class="cert-meta">Google Cloud Program | 2025</span>
+                                </div>
+                            </div>
+
+                            <div class="cert-card glass-card">
+                                <i class="fa-solid fa-certificate cert-icon"></i>
+                                <div class="cert-details">
+                                    <h4>Artificial Intelligence Certification</h4>
+                                    <span class="cert-meta">Technical Program | 2024</span>
+                                </div>
+                            </div>
+
+                            <div class="cert-card glass-card">
+                                <i class="fa-solid fa-certificate cert-icon"></i>
+                                <div class="cert-details">
+                                    <h4>Python Programming (95.5%)</h4>
+                                    <span class="cert-meta">Elite Credential | 2024</span>
+                                </div>
+                            </div>
+
+                            <div class="cert-card glass-card">
+                                <i class="fa-solid fa-certificate cert-icon"></i>
+                                <div class="cert-details">
+                                    <h4>Diploma in Computer Applications</h4>
+                                    <span class="cert-meta">DCA (92% Score) | 2023</span>
+                                </div>
+                            </div>
+
+                            <div class="cert-card glass-card">
+                                <i class="fa-solid fa-certificate cert-icon"></i>
+                                <div class="cert-details">
+                                    <h4>Power BI Masterclass</h4>
+                                    <span class="cert-meta">Novitech Solutions | 2024</span>
+                                </div>
+                            </div>
+
+                            <div class="cert-card glass-card">
+                                <i class="fa-solid fa-certificate cert-icon"></i>
+                                <div class="cert-details">
+                                    <h4>LinkedIn Learning Certifications</h4>
+                                    <span class="cert-meta">Full Stack Web & Databases | 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Journey -->
+                <div class="journey-wrapper glass-card animate-scroll">
+                    <h3>My Journey at a Glance</h3>
+                    <div class="journey-timeline">
+                        <div class="journey-node">
+                            <div class="node-year">2023</div>
+                            <div class="node-content">B.Tech AI & DS Start & Frontend Intern</div>
+                        </div>
+                        <div class="journey-node">
+                            <div class="node-year">2024</div>
+                            <div class="node-content">Machine Learning & Data Analytics Intern</div>
+                        </div>
+                        <div class="journey-node">
+                            <div class="node-year">2025</div>
+                            <div class="node-content">Launched Freelance Web Development Setup</div>
+                        </div>
+                        <div class="journey-node active-node">
+                            <div class="node-year">2026</div>
+                            <div class="node-content">Seeking Software Developer / AI Roles</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT SECTION -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header animate-scroll">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Let's Build Something Amazing Together</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid animate-scroll">
+                    <!-- Left: Contact Details -->
+                    <div class="contact-info-panel glass-card">
+                        <h3>Dhanush S</h3>
+                        <p class="contact-panel-desc">
+                            Feel free to drop me a message, send an email, or connect via professional platforms. I'm always open to discussing new placement opportunities, freelance work, or technical collaborations.
+                        </p>
+                        
+                        <div class="contact-info-list">
+                            <a href="mailto:s46dhanush2005@gmail.com" class="info-link">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <strong>Email Address</strong>
+                                    <span>s46dhanush2005@gmail.com</span>
+                                </div>
+                            </a>
+                            <a href="tel:+916379855062" class="info-link">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <strong>Phone Number</strong>
+                                    <span>+91 6379855062</span>
+                                </div>
+                            </a>
+                            <div class="info-link">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <div>
+                                    <strong>Location</strong>
+                                    <span>Nagapattinam, Tamil Nadu, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-panel">
+                            <a href="https://www.linkedin.com/in/dhanush-s-15p" target="_blank" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="https://github.com/dhanushsakthi" target="_blank" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                            <a href="resume.pdf" download="Dhanush_S_Resume.pdf" aria-label="Printable Resume" title="Download Resume"><i class="fa-solid fa-file-pdf"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Right: Form -->
+                    <div class="contact-form-panel glass-card">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Let's collaborate on..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                        <!-- Submit Response Alert -->
+                        <div id="form-status" class="form-status-alert"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Dhanush S. All rights reserved. | Turning Ideas Into Digital Solutions.</p>
+            <div class="footer-bottom-links">
+                <a href="#home">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PROJECT MODAL POPUP -->
+    <div class="modal-overlay" id="project-modal">
+        <div class="modal-container glass-card">
+            <button class="modal-close" id="modal-close-btn">&times;</button>
+            <div class="modal-body" id="modal-body-content">
+                <!-- Content injected dynamically via script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Script assets -->
+    <script src="script.js"></script>
+</body>
+</html>
