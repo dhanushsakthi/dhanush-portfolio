@@ -223,9 +223,9 @@ export const projects = [
       "Built with Python and Pandas",
     ],
     tech: ["Python", "Pandas", "Scikit-learn"],
-    // No live website for this one — it is an ML model, not a website.
-    liveUrl: "",
-    liveLabel: "",
+    // Live demo page inside this site — the trained model runs in the browser.
+    liveUrl: "/demo/fraud-detection",
+    liveLabel: "Try live demo",
     gradient: "slate" as ProjectGradient,
   },
 ];

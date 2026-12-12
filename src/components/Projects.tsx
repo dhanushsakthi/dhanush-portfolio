@@ -68,17 +68,28 @@ export default function Projects() {
                   ))}
                 </ul>
 
-                {/* Live link — only shown when the project has one. */}
+                {/* Live link — only shown when the project has one.
+                    Internal demo pages stay in the same tab with no
+                    external arrow; external sites open in a new tab. */}
                 <div className="mt-auto pt-5">
                   {project.liveUrl ? (
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm font-semibold text-accent hover:underline"
-                    >
-                      Live Website: {project.liveLabel} →
-                    </a>
+                    project.liveUrl.startsWith("/") ? (
+                      <a
+                        href={project.liveUrl}
+                        className="text-sm font-semibold text-accent hover:underline"
+                      >
+                        {project.liveLabel}
+                      </a>
+                    ) : (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm font-semibold text-accent hover:underline"
+                      >
+                        Live Website: {project.liveLabel} →
+                      </a>
+                    )
                   ) : (
                     <span className="text-sm text-slate-400">
                       ML model — no live website
