@@ -132,54 +132,6 @@ export const projects = [
     gradient: "blue" as ProjectGradient,
   },
   {
-    title: "Health Insurance TN",
-    subtitle: "Insurance Services Website",
-    context: "Freelance Project",
-    description:
-      "Business website for a health insurance service in Tamil Nadu, presenting insurance plans and services with enquiry functionality.",
-    features: [
-      "Insurance plans and service details",
-      "Enquiry functionality and contact details",
-      "Responsive interface for mobile and desktop",
-    ],
-    tech: ["CMS Development", "HTML", "CSS", "JavaScript"],
-    liveUrl: "http://www.healthinsurancetn.in",
-    liveLabel: "healthinsurancetn.in",
-    gradient: "navy" as ProjectGradient,
-  },
-  {
-    title: "MVNK Silvers",
-    subtitle: "Silver Jewellery Website",
-    context: "Freelance Project",
-    description:
-      "Business website for MVNK Silvers, a silver jewellery store, showcasing collections with store details and enquiry functionality.",
-    features: [
-      "Jewellery collections showcase",
-      "Store details and enquiry functionality",
-      "Responsive interface for mobile and desktop",
-    ],
-    tech: ["CMS Development", "HTML", "CSS", "JavaScript"],
-    liveUrl: "https://www.mvnksilvers.com",
-    liveLabel: "mvnksilvers.com",
-    gradient: "blue" as ProjectGradient,
-  },
-  {
-    title: "Tots & Teens Child Care Clinic",
-    subtitle: "Child Care Clinic Website",
-    context: "Freelance Project",
-    description:
-      "Website for Tots & Teens, a child care clinic, presenting clinic services and doctor details with appointment and contact functionality.",
-    features: [
-      "Clinic services and doctor details",
-      "Appointment and contact functionality",
-      "Responsive interface for mobile and desktop",
-    ],
-    tech: ["CMS Development", "HTML", "CSS", "JavaScript"],
-    liveUrl: "https://totsandteenschildcareclinic.com/",
-    liveLabel: "totsandteenschildcareclinic.com",
-    gradient: "slate" as ProjectGradient,
-  },
-  {
     title: "Brisk Art and Creation",
     subtitle: "Architecture & Interior Website",
     context: "Freelance Project",
@@ -258,38 +210,6 @@ export const projects = [
     liveUrl: "https://www.magizhbuilders.com",
     liveLabel: "magizhbuilders.com",
     gradient: "blue" as ProjectGradient,
-  },
-  {
-    title: "Salem District Weightlifting Association",
-    subtitle: "Sports Association Website",
-    context: "Freelance Project",
-    description:
-      "Website for the Salem District Weightlifting Association, presenting the association, its events and members with contact functionality.",
-    features: [
-      "Association details and event information",
-      "Member and event updates",
-      "Contact details and responsive interface",
-    ],
-    tech: ["CMS Development", "HTML", "CSS", "JavaScript"],
-    liveUrl: "https://www.salemdistrictweightliftingassociation.in/",
-    liveLabel: "salemdistrictweightliftingassociation.in",
-    gradient: "slate" as ProjectGradient,
-  },
-  {
-    title: "Veejay Exports and Imports",
-    subtitle: "Import & Export Business Website",
-    context: "Freelance Project",
-    description:
-      "Business website for Veejay Exports and Imports, presenting the company's trading services with enquiry functionality.",
-    features: [
-      "Import and export services overview",
-      "Enquiry functionality and contact details",
-      "Responsive interface for mobile and desktop",
-    ],
-    tech: ["CMS Development", "HTML", "CSS", "JavaScript"],
-    liveUrl: "https://www.veejayexportsandimports.com/",
-    liveLabel: "veejayexportsandimports.com",
-    gradient: "navy" as ProjectGradient,
   },
   {
     title: "Banking Fraud Prediction",
