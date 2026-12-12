@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     description:
       "Full-Stack Web Developer building CMS and e-commerce platforms for 12+ real-world clients. Strong in Python, Java, SQL, API integration, databases, and machine learning.",
     type: "website",
-    url: "https://dhanushportfolio-lemon.vercel.app/",
+    url: "https://dhanush-portfolio-dev.vercel.app/",
   },
 };
 
