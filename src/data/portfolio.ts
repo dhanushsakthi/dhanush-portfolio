@@ -17,6 +17,8 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/dhanush-s-15p",
   github: "https://github.com/dhanushsakthi",
   resumeFile: "/Dhanush_S_Resume.pdf",
+  // Professional headshot shown in the Hero section.
+  photo: "/dhanush-photo.png",
 };
 
 export const about = {

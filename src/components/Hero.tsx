@@ -1,6 +1,6 @@
 // Hero — the first thing a recruiter sees.
-// Developer-first: name, title, tagline, and clear next steps.
-// No photos: the avatar is just initials in a navy circle.
+// Developer-first: photo, name, title, tagline, and clear next steps.
+import Image from "next/image";
 import { profile } from "@/data/portfolio";
 
 export default function Hero() {
@@ -8,10 +8,15 @@ export default function Hero() {
     <section id="top" className="border-b border-slate-100 bg-white">
       <div className="mx-auto flex max-w-[1100px] flex-col gap-8 px-6 py-16 sm:py-20">
         <div className="flex items-start gap-5">
-          {/* Initials avatar — no photo needed. */}
-          <span className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-navy text-2xl font-bold text-white sm:h-24 sm:w-24 sm:text-3xl">
-            DS
-          </span>
+          {/* Professional headshot in a circle. */}
+          <Image
+            src={profile.photo}
+            alt="Dhanush S"
+            width={96}
+            height={96}
+            priority
+            className="h-20 w-20 shrink-0 rounded-full border border-slate-200 object-cover sm:h-24 sm:w-24"
+          />
           <div>
             {/* Availability badge */}
             <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
