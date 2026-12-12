@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import FraudDemoForm from "./FraudDemoForm";
+import LiveMonitor from "./LiveMonitor";
 import { FRAUD_MODEL } from "@/data/fraudModel";
 
 export const metadata: Metadata = {
-  title: "Banking Fraud Detection Demo — Dhanush S",
+  title: "Real-Time Fraud Detection System — Dhanush S",
   description:
-    "Try a machine learning model that scores bank transactions for fraud. A decision tree trained on public sample data, running entirely in your browser.",
+    "A simulated real-time banking fraud detection system: a live transaction stream scored by a machine learning model, with alerts, metrics, and manual review. Runs entirely in your browser.",
 };
 
 const metrics = FRAUD_MODEL.metrics;
@@ -24,6 +25,29 @@ function MetricCard({ label, value }: { label: string; value: string }) {
   );
 }
 
+const PIPELINE_STEPS = [
+  {
+    step: "1. Ingest",
+    text: "Every payment enters the stream the moment it is made — UPI, card, or ATM — and is queued for scoring.",
+  },
+  {
+    step: "2. Feature engineering",
+    text: "In milliseconds, the system builds the signals: amount vs usual spend, new device, velocity in the last 24 hours.",
+  },
+  {
+    step: "3. Model scoring",
+    text: "The decision tree scores the transaction — the same model running in this demo — and returns a fraud probability.",
+  },
+  {
+    step: "4. Decision",
+    text: "Low risk is approved instantly. Medium risk is flagged for review. High risk is blocked before money moves.",
+  },
+  {
+    step: "5. Alert & action",
+    text: "Flagged transactions land in an analyst queue with the reasons, and the customer can be notified in real time.",
+  },
+];
+
 export default function FraudDetectionDemoPage() {
   return (
     <main className="bg-white">
@@ -36,29 +60,99 @@ export default function FraudDetectionDemoPage() {
         </Link>
 
         <div className="mt-6">
-          <SectionHeading title="Banking Fraud Detection — Live Demo" />
+          <SectionHeading title="Banking Fraud Detection — Real-Time System" />
         </div>
 
         <h1 className="text-3xl font-bold leading-tight text-navy">
-          Is this transaction fraud?
+          Real-time fraud detection, live in your browser
         </h1>
         <p className="mt-3 max-w-[720px] text-base leading-relaxed text-slate-600">
           This is the machine learning model from my banking fraud prediction
-          project, trained during my internship at Livewire India. Fill in a
-          transaction below and the model scores it on the spot — the whole
-          check runs in your browser, and nothing you type leaves your device.
+          project, trained during my internship at Livewire India — rebuilt
+          here the way it works in a real bank: a live stream of transactions
+          scored as they arrive, with alerts, metrics, and a manual review
+          desk. The stream below is simulated, but every score comes from the
+          real model, and the whole system runs in your browser — nothing
+          leaves your device.
         </p>
 
-        {/* Interactive demo */}
-        <section className="mt-10 rounded-lg border border-slate-200 bg-white p-6">
-          <h2 className="text-lg font-bold text-navy">Try a transaction</h2>
+        {/* Real-time monitor */}
+        <section className="mt-10">
+          <LiveMonitor />
+        </section>
+
+        {/* Manual review — the original single-transaction checker */}
+        <section className="mt-12 rounded-lg border border-slate-200 bg-white p-6">
+          <h2 className="text-lg font-bold text-navy">
+            Manual review — check one transaction
+          </h2>
           <p className="mt-1 text-sm leading-relaxed text-slate-600">
-            Change any field, or load one of the two examples, then press
-            “Check transaction”.
+            The same model, one transaction at a time — the way an analyst
+            would re-check a flagged payment. Change any field, or load one of
+            the two examples, then press “Check transaction”.
           </p>
           <div className="mt-5">
             <FraudDemoForm />
           </div>
+        </section>
+
+        {/* How a real system works */}
+        <section className="mt-12">
+          <h2 className="text-lg font-bold text-navy">
+            How a real fraud system works
+          </h2>
+          <p className="mt-2 max-w-[720px] text-sm leading-relaxed text-slate-600">
+            This demo simulates the same pipeline a bank runs in production —
+            the only difference is scale. In production the stream never
+            stops, and the model is one part of a larger system.
+          </p>
+          <ol className="mt-5 grid gap-4 md:grid-cols-3 lg:grid-cols-5">
+            {PIPELINE_STEPS.map((item) => (
+              <li
+                key={item.step}
+                className="rounded-lg border border-slate-200 bg-white p-4"
+              >
+                <p className="text-sm font-bold text-navy">{item.step}</p>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                  {item.text}
+                </p>
+              </li>
+            ))}
+          </ol>
+          <h3 className="mt-8 text-base font-bold text-navy">
+            What production adds that this demo does not
+          </h3>
+          <ul className="mt-3 space-y-1.5 text-sm text-slate-600">
+            <li className="flex gap-2">
+              <span className="text-accent">•</span>Streaming infrastructure
+              (such as Kafka) so millions of transactions a day can be scored
+              with millisecond latency.
+            </li>
+            <li className="flex gap-2">
+              <span className="text-accent">•</span>Model monitoring and
+              drift detection — watching for fraud patterns changing and for
+              the model&apos;s accuracy slipping over time.
+            </li>
+            <li className="flex gap-2">
+              <span className="text-accent">•</span>A human review loop:
+              analysts confirm or overturn flags, and their decisions feed
+              back into the system.
+            </li>
+            <li className="flex gap-2">
+              <span className="text-accent">•</span>Feedback and retraining:
+              confirmed fraud cases are added to the training data so the
+              model keeps learning new tricks.
+            </li>
+            <li className="flex gap-2">
+              <span className="text-accent">•</span>Audit trails and
+              compliance logging, so every blocked payment can be explained.
+            </li>
+          </ul>
+          <p className="mt-3 max-w-[720px] text-sm leading-relaxed text-slate-600">
+            This page simulates that pipeline end to end — ingest, features,
+            scoring, decision, alert — with synthetic data and a real trained
+            model, so you can see how the pieces fit together.
+          </p>
         </section>
 
         {/* How it works */}
@@ -88,6 +182,19 @@ export default function FraudDetectionDemoPage() {
               counts in the last 24 hours, time since the last transaction
             </li>
           </ul>
+          <p className="mt-4 max-w-[720px] text-sm leading-relaxed text-slate-600">
+            The stream uses three verdicts: below 50% fraud probability the
+            transaction is <strong className="text-slate-700">Approved</strong>
+            ; 50–90% is{" "}
+            <strong className="text-slate-700">Flagged</strong> for review;
+            90% and above is{" "}
+            <strong className="text-slate-700">Blocked</strong>. The model
+            itself only outputs a probability — the tiers are the decision
+            policy on top of it. Note the model can also be wrong: it
+            occasionally flags a genuine transaction, which is exactly why
+            flagged payments go to human review instead of being blocked
+            outright.
+          </p>
         </section>
 
         {/* Measured results */}
@@ -137,11 +244,14 @@ export default function FraudDetectionDemoPage() {
             </a>{" "}
             (Hugging Face) — {FRAUD_MODEL.datasetRows.toLocaleString("en-IN")}{" "}
             synthetic UPI-style bank transactions. No licence is stated on the
-            dataset page. Two honest limits: the sample is perfectly balanced
-            (50% fraud), while real-world fraud is far rarer (around 0.1%), so
-            the percentages above flatter the model; and synthetic patterns do
-            not cover every real fraud trick. This is a portfolio demo, not
-            production fraud detection — never use it to block real payments.
+            dataset page. The live stream above is simulated: its
+            transactions are generated in your browser from the same feature
+            distributions, not real bank traffic. Two honest limits: the
+            sample is perfectly balanced (50% fraud), while real-world fraud
+            is far rarer (around 0.1%), so the percentages above flatter the
+            model; and synthetic patterns do not cover every real fraud trick.
+            This is a portfolio demo, not production fraud detection — never
+            use it to block real payments.
           </p>
         </section>
       </div>
