@@ -21,6 +21,20 @@ export default function Certifications() {
                 {cert.detail && (
                   <p className="text-sm text-slate-500">{cert.detail}</p>
                 )}
+                {"image" in cert && cert.image ? (
+                  <figure className="mt-4 max-w-[420px]">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={cert.image}
+                      alt="Dhanush S receiving the First Prize at ImageCon Academy Engineers Day Contest 2026"
+                      className="w-full rounded-lg border border-slate-200"
+                    />
+                    <figcaption className="mt-2 text-sm text-slate-500">
+                      Receiving the First Prize — Engineers Day Contest 2026,
+                      ImageCon Academy, Oct 2026
+                    </figcaption>
+                  </figure>
+                ) : null}
               </div>
               {cert.date && (
                 <p className="text-sm font-semibold whitespace-nowrap text-slate-600">

@@ -283,8 +283,9 @@ export const education = [
 export const certifications = [
   {
     name: "First Prize — ImageCon Academy · Cash Prize: Rs. 20,000",
-    detail: "Engineer's Day Contest 2026",
-    date: "2026",
+    detail: "Engineer's Day Contest 2026 · 1st Rank · 2026 Champion",
+    date: "Oct 2026",
+    image: "/imagecon-first-prize.jpg",
   },
   {
     name: "Agentic AI Day Participation — Google Cloud",
